@@ -247,6 +247,66 @@ body{font-family:var(--sans);font-size:15px;letter-spacing:.005em}
 .closing .secondary a{font-size:14px;padding:8px 2px}
 .closing .secondary{gap:12px 26px}
 @media(max-width:650px){.brand-sub{display:none}.nav{gap:10px}.brand{gap:9px;min-width:0}.brand-name{font-size:17px;letter-spacing:.03em;white-space:nowrap}.lang button{padding:7px 9px}.topline{font-size:10px}.feature p{font-size:13px}}
+
+/* Phone layout refinements (v9) */
+body{overflow-x:clip}
+h1,h2,h3,.brand-name{overflow-wrap:break-word}
+@media(hover:none){.btn:hover{transform:none}}
+@media(max-width:650px){
+ header{padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
+ .nav{gap:8px}
+ .brand{flex:1 1 auto;min-width:0;gap:8px}
+ .brand-name{font-size:clamp(13px,4.6vw,18px);letter-spacing:.02em}
+ .navtools{flex:none}
+ .brand-mark{flex:none}
+ .navlinks{max-height:calc(100vh - 66px);max-height:calc(100dvh - 66px);overflow-y:auto;gap:4px;padding:12px 24px 20px}
+ .navlinks a{display:block;width:100%;padding:12px 0;font-size:12px;border-bottom:1px solid var(--line)}
+ .navlinks a:last-child{border-bottom:0}
+ .hero-copy{padding:56px 24px 52px 34px;min-height:0}
+ .hero-copy:before{left:16px}
+ .hero-index .rule,.hero-index .eyebrow:last-child{display:none}
+ .hero-index{margin-bottom:22px}
+ .hero h1{font-size:clamp(42px,14vw,78px);max-width:100%}
+ .hero-lead{max-width:100%;margin-bottom:28px}
+ .hero-note{line-height:1.7;margin-top:20px}
+ .hero-art{min-height:clamp(320px,100vw,460px)}
+ .hero-count{writing-mode:horizontal-tb;right:0;left:auto;top:0;padding:9px 14px;font-size:16px;letter-spacing:.04em;max-width:100%}
+ .art-caption{max-width:calc(100% - 32px);padding:12px 16px;font-size:clamp(19px,6vw,23px)}
+ .art-caption small{font-size:10px;margin-bottom:6px}
+ .marquee{display:flex;padding:13px 0;font-size:18px}
+ .marquee span{flex:none;padding:0 24px;animation:mq 22s linear infinite}
+ @keyframes mq{to{transform:translateX(-100%)}}
+ .intro-strip{grid-template-columns:1fr 1fr}
+ .intro-item{flex-direction:column;align-items:flex-start;gap:8px;padding:22px 14px;min-height:0;border-right:1px solid var(--line)}
+ .intro-item:nth-child(odd){padding-left:0}
+ .intro-item:nth-child(even){border-right:0;padding-right:0}
+ .intro-item:nth-child(-n+2){border-bottom:1px solid var(--line)}
+ .intro-item:last-child{border-right:0}
+ .intro-item strong{font-size:18px;margin-bottom:4px}
+ .intro-item small{display:block;font-size:13px;line-height:1.45}
+ .feature-grid{grid-template-columns:1fr}
+ .feature{min-height:0;padding:26px 22px 28px}
+ .feature p{max-width:none}
+ .section-desc{max-width:none}
+ .phone-stage{min-height:0}
+ .faq summary{font-size:18px;align-items:flex-start}
+ .faq summary:after{flex:none}
+ .closing .btn{width:100%;max-width:360px}
+ .footer-inner{padding-bottom:env(safe-area-inset-bottom,0px)}
+}
+@media(max-width:650px) and (prefers-reduced-motion:reduce){
+ .marquee{display:block;white-space:normal;text-align:center;line-height:1.5}
+ .marquee span+span{display:none}
+ .marquee span{animation:none!important;padding:0 16px}
+}
+@media(max-width:360px){
+ .shell{width:calc(100% - 28px)}
+ .brand-mark{width:28px;height:28px;font-size:18px}
+ .lang button{padding:7px 8px}
+ .menu-btn{width:40px;height:40px}
+ .hero-copy{padding:48px 18px 44px 28px}
+ .section-head h2,.manifesto-copy h2,.reading-copy h2,.install h2,.faq-wrap h2,.closing h2{font-size:clamp(38px,12vw,48px)}
+}
 </style>
 </head>
 <body>
