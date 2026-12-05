@@ -2,392 +2,366 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="description" content="NYIMBO ZA UMOJA: a free Android app with 100+ Swahili gospel hymns. Read, search and sing along offline.">
-<meta name="theme-color" content="#2e4a00">
-<meta property="og:title" content="NYIMBO ZA UMOJA | Swahili Gospel Hymns, offline">
-<meta property="og:description" content="Free Android app with 100+ Swahili gospel hymns. Read, search and sing along offline.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="NYIMBO ZA UMOJA — a free Android collection of Swahili gospel hymns. Read, search and sing together, online or offline.">
+<meta name="theme-color" content="#eee8dc">
+<link rel="canonical" href="https://roluxstudios.github.io/nyimbo-za-umoja/">
+<meta property="og:url" content="https://roluxstudios.github.io/nyimbo-za-umoja/">
+<meta property="og:image" content="https://roluxstudios.github.io/nyimbo-za-umoja/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23211e19'/%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='%23ad8750' stroke-width='2'/%3E%3Ctext x='32' y='43' font-size='32' text-anchor='middle' fill='%23d1b17c' font-family='Georgia,serif'%3E%E2%99%AA%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta property="og:title" content="NYIMBO ZA UMOJA — Hymns for Every Generation">
+<meta property="og:description" content="A timeless collection of Swahili gospel hymns. Read, search and sing offline.">
 <meta property="og:type" content="website">
-<meta name="google-site-verification" content="EwuKi2nYAp7Csap_HDh_r73a25KLR53MQ2I4If9VNqw" />
-<title>NYIMBO ZA UMOJA | Swahili Gospel Hymns, offline</title>
+<title>NYIMBO ZA UMOJA — Hymns for Every Generation</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#f5f7ef; --surface:#ffffff; --ink:#1c2412; --muted:#5c6650; --line:#e0e6d0;
-  --brand:#3f6200; --brand-2:#4f7a00; --sun:#f2b84b; --sun-ink:#3a2a00;
-  --hero-a:#1d3000; --hero-b:#4a7200; --wa:#25d366;
-  --serif:"Fraunces",Georgia,"Times New Roman",serif;
-  --sans:"Figtree",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+ --paper:#eee8dc;--paper2:#e5ddcf;--white:#f8f5ee;--ink:#211d18;--muted:#71695e;
+ --line:rgba(43,36,28,.2);--dark:#211e19;--dark2:#302a22;--gold:#ad8750;--gold-light:#d1b17c;
+ --serif:"Lora",Georgia,serif;--display:"Cormorant Garamond",Georgia,serif;--sans:"DM Sans",Arial,sans-serif;
+ --shadow:0 24px 70px rgba(35,27,18,.16);--max:1440px;
 }
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --bg:#141612; --surface:#1f221b; --ink:#eef2e6; --muted:#aab39a; --line:#2e3328;
-    --brand:#b8e063; --brand-2:#6a9a10;
-  }
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}button,input{font:inherit}button,a{-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+img{display:block;max-width:100%;height:auto}.hero-art img,.manifesto-image img{height:100%}.shell{width:min(var(--max),100% - 64px);margin:auto}
+.eyebrow{font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--gold)}
+.rule{height:1px;background:var(--line);flex:1}
+.topline{height:30px;background:var(--dark);color:#d8cbb7;font-size:9px;letter-spacing:.2em;text-transform:uppercase;display:flex;align-items:center;justify-content:center}
+header{position:sticky;top:0;z-index:20;background:rgba(238,232,220,.94);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:220px}
+.brand-mark{width:38px;height:38px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-family:var(--serif);font-size:22px}
+.brand-name{font:500 18px var(--display);letter-spacing:.07em;line-height:1.05}
+.brand-sub{font-size:8px;letter-spacing:.23em;color:var(--muted);margin-top:5px}
+.navlinks{display:flex;align-items:center;gap:30px}
+.navlinks a{text-decoration:none;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#554d43;transition:color .2s}
+.navlinks a:hover{color:var(--gold)}
+.navtools{display:flex;align-items:center;gap:12px}
+.lang{display:flex;border:1px solid var(--line);border-radius:30px;padding:3px}
+.lang button{border:0;background:transparent;padding:6px 10px;border-radius:20px;font-size:10px;color:var(--muted);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--dark);color:var(--white)}
+.menu-btn{display:none;background:none;border:1px solid var(--line);width:40px;height:40px;border-radius:50%;font-size:19px}
+.hero{min-height:660px;display:grid;grid-template-columns:49% 51%;border-bottom:1px solid var(--line)}
+.hero-copy{padding:95px max(7vw,48px) 80px max(calc((100vw - var(--max))/2),32px);display:flex;flex-direction:column;justify-content:center;position:relative}
+.hero-copy:before{content:"";position:absolute;left:22px;top:12%;height:76%;width:1px;background:var(--gold-light)}
+.hero-index{display:flex;align-items:center;gap:15px;margin-bottom:28px}
+.hero h1{font:400 clamp(54px,6vw,92px)/.98 var(--display);letter-spacing:-.045em;margin:0 0 25px;max-width:680px}
+.hero h1 em{font-family:var(--serif);font-weight:400;font-style:italic;color:#947346}
+.hero-lead{font:400 17px/1.75 var(--serif);color:#5c5449;max-width:480px;margin:0 0 32px}
+.hero-actions{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:15px 23px;background:var(--dark);color:var(--white);text-decoration:none;text-transform:uppercase;letter-spacing:.13em;font-size:10px;font-weight:700;border:1px solid var(--dark);transition:all .25s}
+.btn:hover{background:var(--gold);border-color:var(--gold);transform:translateY(-2px)}
+.btn-light{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn-light:hover{color:white}
+.hero-note{font-size:10px;letter-spacing:.1em;color:var(--muted);margin-top:24px}
+.hero-art{position:relative;min-height:660px;background:var(--paper2);overflow:hidden}
+.hero-art img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
+.art-caption,.hero-count{text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.hero-count{background:rgba(22,19,15,.6);padding:16px 8px}
+.art-caption{background:rgba(22,19,15,.6);padding:14px 18px;left:0!important;bottom:0!important;right:auto}
+.hero-art img{object-position:65% center}
+.art-caption{position:absolute;z-index:1;bottom:35px;left:38px;color:#f6f0e5;font:italic 17px var(--serif)}
+.art-caption small{display:block;font:9px var(--sans);letter-spacing:.2em;text-transform:uppercase;margin-bottom:8px;color:#d9c7a9}
+.hero-count{position:absolute;z-index:2;right:30px;top:34px;color:white;font:italic 18px var(--serif);writing-mode:vertical-rl;letter-spacing:.1em}
+.marquee{background:var(--dark);color:#e8ddcb;overflow:hidden;white-space:nowrap;padding:15px 0;font:italic 15px var(--serif);letter-spacing:.1em}
+.marquee span{padding:0 32px}.marquee b{color:var(--gold-light);font-weight:400}
+.intro-strip{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.intro-item{padding:28px 30px;border-right:1px solid var(--line);display:flex;gap:16px;align-items:center}
+.intro-item:last-child{border:0}.intro-symbol{font:28px var(--serif);color:var(--gold)}
+.intro-item strong{display:block;font:500 14px var(--serif);margin-bottom:3px}
+.intro-item small{font-size:10px;color:var(--muted)}
+.section{padding:110px 0}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:48px}
+.section-head h2{font:400 clamp(42px,5vw,68px)/1.02 var(--display);letter-spacing:-.035em;margin:10px 0 0}
+.section-head h2 em{font-family:var(--serif);font-style:italic}
+.section-desc{max-width:350px;font:15px/1.8 var(--serif);color:var(--muted);margin:0}
+.manifesto{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}
+.manifesto-image{height:590px;position:relative;background:var(--paper2);overflow:hidden}
+.manifesto-image img{width:100%;height:100%;object-fit:cover}
+.manifesto-copy{padding:35px 0}
+.manifesto-copy h2{font:400 clamp(45px,5vw,72px)/1.02 var(--display);margin:18px 0 26px}
+.manifesto-copy h2 em{font-family:var(--serif);font-style:italic}
+.manifesto-copy>p{font:17px/1.9 var(--serif);color:#655c50;max-width:520px}
+.manifesto-quote{border-top:1px solid var(--line);margin-top:38px;padding-top:22px;font:italic 23px var(--serif);color:#927347}
+.feature-band{background:var(--dark);color:var(--white);padding:90px 0}
+.feature-band .eyebrow{color:var(--gold-light)}
+.feature-band .section-head h2{color:var(--white)}
+.feature-band .section-desc{color:#c0b4a2}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(255,255,255,.2);border-left:1px solid rgba(255,255,255,.2)}
+.feature{padding:32px 30px 35px;border-right:1px solid rgba(255,255,255,.2);border-bottom:1px solid rgba(255,255,255,.2);min-height:190px}
+.feature-no{font:italic 14px var(--serif);color:var(--gold-light)}
+.feature h3{font:400 25px var(--serif);margin:18px 0 8px}
+.feature p{font-size:12px;line-height:1.8;color:#c6bdaf;max-width:300px;margin:0}
+.reading{display:grid;grid-template-columns:1fr 1fr;gap:9%;align-items:center}
+.reading-copy h2{font:400 clamp(44px,5vw,68px)/1.02 var(--display);margin:16px 0 22px}
+.reading-copy h2 em{font-family:var(--serif)}
+.reading-copy>p{font:16px/1.9 var(--serif);color:var(--muted);max-width:490px}
+.check-list{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:16px}
+.check-list li{display:flex;gap:14px;font-size:12px;color:#514a40}
+.check-list li:before{content:"✦";color:var(--gold);font-size:12px}
+.phone-stage{min-height:520px;display:grid;place-items:center}
+.app-shot{display:block;width:min(280px,72vw);height:auto;aspect-ratio:720/1640;object-fit:cover;object-position:top;border-radius:26px;box-shadow:0 14px 40px rgba(0,0,0,.18)}
+.hymn-section{background:var(--paper2)}
+.hymn-search{display:flex;align-items:center;gap:15px;max-width:570px;border-bottom:1px solid var(--ink);padding:12px 0;margin-bottom:35px}
+.hymn-search input{width:100%;border:0;outline:0;background:transparent;color:var(--ink);font:italic 21px var(--serif)}
+.hymn-search span{color:var(--gold);font-size:22px}
+.hymn-grid{display:grid;grid-template-columns:repeat(3,1fr);column-gap:42px}
+.hymn{display:flex;align-items:center;gap:16px;padding:17px 0;border-bottom:1px solid var(--line);font:16px var(--serif)}
+.hymn b{font:10px var(--sans);color:var(--gold);min-width:25px}
+.hymn span{letter-spacing:.02em}.empty{display:none;color:var(--muted);font:italic 15px var(--serif);margin-top:20px}
+.install{background:var(--white)}
+.install-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:9%;align-items:start}
+.install h2{font:400 clamp(42px,5vw,66px)/1.05 var(--display);margin:16px 0}
+.install-copy p{font:16px/1.85 var(--serif);color:var(--muted)}
+.steps{counter-reset:steps;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:steps;display:grid;grid-template-columns:48px 1fr;gap:18px;padding:22px 0;border-bottom:1px solid var(--line);font:16px/1.65 var(--serif)}
+.steps li:before{content:"0" counter(steps);font:italic 17px var(--serif);color:var(--gold)}
+.faq-wrap{display:grid;grid-template-columns:.7fr 1.3fr;gap:10%}
+.faq-wrap h2{font:400 clamp(43px,5vw,66px)/1.03 var(--display);margin:15px 0}
+.faq-intro p{font:15px/1.8 var(--serif);color:var(--muted)}
+.faq details{border-bottom:1px solid var(--line);padding:20px 0}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;font:19px var(--serif)}
+.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";font:22px var(--sans);color:var(--gold)}
+.faq details[open] summary:after{content:"−"}
+.faq details p{font-size:12px;line-height:1.9;color:var(--muted);max-width:580px;margin:13px 0 0}
+.faq details a{color:#8b693d;font-weight:700}
+.closing{background:var(--dark);color:var(--white);padding:95px 0;text-align:center;position:relative;overflow:hidden}
+.closing .eyebrow{color:var(--gold-light)}
+.closing h2{font:400 clamp(48px,6vw,78px)/1.02 var(--display);max-width:800px;margin:20px auto}
+.closing h2 em{font-family:var(--serif)}
+.closing p{font:16px/1.8 var(--serif);color:#c6bdaf;margin:0 auto 30px}
+.closing .btn{background:var(--gold-light);border-color:var(--gold-light);color:var(--dark)}
+.closing .btn:hover{background:#e2c99f}
+.closing .secondary{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margin-top:24px}
+.closing .secondary a{font-size:11px;color:#d5c9b7;text-decoration:none}
+footer{background:#171511;color:#b9ad9c;padding:28px 0}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:10px;letter-spacing:.06em}
+.footer-brand{font:17px var(--display);color:#eee5d7;letter-spacing:.1em}
+.footer-note{font-size:9px;color:#8e8374}
+@media(max-width:900px){
+ .shell{width:min(100% - 40px,var(--max))}
+ .nav{height:70px}.navlinks{gap:16px}.navlinks a{font-size:9px}
+ .brand{min-width:auto}.brand-name{font-size:16px}
+ .hero{min-height:570px}.hero-copy{padding:70px 35px 65px 45px}.hero-art{min-height:570px}
+ .intro-item{padding:22px 15px}.intro-item small{font-size:9px}
+ .section{padding:80px 0}.manifesto{gap:5%}.manifesto-image{height:480px}
+ .hymn-grid{grid-template-columns:repeat(2,1fr)}
 }
-:root[data-theme="dark"]{
-  --bg:#141612; --surface:#1f221b; --ink:#eef2e6; --muted:#aab39a; --line:#2e3328;
-  --brand:#b8e063; --brand-2:#6a9a10;
+@media(max-width:650px){
+ .shell{width:calc(100% - 36px)}
+ .hero-art{min-height:clamp(300px,92vw,430px)}
+ .hero-art img{object-position:65% center}
+ .manifesto-image{height:clamp(300px,88vw,430px)}
+ .manifesto-image img{object-position:center center}
+ .topline{font-size:8px}
+ .nav{height:66px}.brand-mark{width:33px;height:33px}.brand-name{font-size:15px}
+ .menu-btn{display:block}.navlinks{display:none;position:absolute;top:66px;left:0;right:0;background:var(--paper);padding:20px 24px 25px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:20px}
+ .navlinks.open{display:flex}.navlinks a{font-size:11px}.navtools{gap:8px}
+ .hero{grid-template-columns:1fr}.hero-copy{padding:76px 28px 60px 36px;min-height:510px}.hero-copy:before{left:14px}
+ .hero h1{font-size:clamp(52px,14vw,76px)}.hero-lead{font-size:16px}
+ .hero-art{min-height:390px}.hero-count{right:18px;top:20px}.art-caption{left:22px;bottom:22px}
+ .hero-actions{align-items:flex-start;flex-direction:column;gap:14px}.hero-actions .btn{width:100%}
+ .intro-strip{grid-template-columns:1fr 1fr}.intro-item{padding:18px 12px;min-height:86px}.intro-item:nth-child(2){border-right:0}.intro-item:nth-child(-n+2){border-bottom:1px solid var(--line)}
+ .intro-symbol{font-size:22px}.intro-item strong{font-size:12px}
+ .section{padding:68px 0}.section-head{display:block;margin-bottom:32px}.section-head h2{font-size:48px}.section-desc{margin-top:18px}
+ .manifesto,.reading,.install-layout,.faq-wrap{grid-template-columns:1fr;gap:35px}
+ .manifesto-image{height:420px;order:2}.manifesto-copy{padding:0}
+ .manifesto-copy h2{font-size:54px}.manifesto-copy>p{font-size:15px}
+ .feature-band{padding:68px 0}.feature-grid{grid-template-columns:1fr 1fr}
+ .feature{padding:23px 17px;min-height:170px}.feature h3{font-size:21px}.feature p{font-size:11px}
+ .reading-copy h2{font-size:52px}.phone-stage{min-height:490px}
+ .hymn-grid{grid-template-columns:1fr}.hymn{padding:15px 0}
+ .install h2{font-size:52px}.steps li{font-size:15px}
+ .faq-wrap{gap:12px}.faq-wrap h2{font-size:52px}
+ .closing{padding:75px 0}.closing h2{font-size:55px}
+ .footer-inner{flex-direction:column;text-align:center}.footer-note{line-height:1.7}
 }
-*{box-sizing:border-box;margin:0;padding:0}
-:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.logo{font-family:var(--serif);font-weight:700;font-size:19px;letter-spacing:.3px;text-decoration:none;display:flex;align-items:center;gap:10px;white-space:nowrap}
-.logo i{width:30px;height:30px;border-radius:9px;background:var(--brand-2);color:#fff;display:grid;place-items:center;font-style:normal;font-size:16px}
-.nav-right{display:flex;align-items:center;gap:20px}
-.nav-right a.l{font-size:15px;font-weight:500;text-decoration:none;color:var(--muted)}
-.nav-right a.l:hover{color:var(--ink)}
-.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--surface)}
-.lang button{font:600 13px var(--sans);border:0;background:none;color:var(--muted);padding:6px 12px;border-radius:999px;cursor:pointer}
-.lang button[aria-pressed="true"]{background:var(--brand-2);color:#fff}
-
-.hero{background:linear-gradient(160deg,var(--hero-a),var(--hero-b));color:#fff;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding-top:76px;padding-bottom:84px}
-.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(38px,6vw,62px);line-height:1.06;letter-spacing:-1.2px;margin-bottom:20px}
-.hero p.lead{font-size:clamp(17px,2.2vw,20px);color:#dfeac4;max-width:30em;margin-bottom:34px}
-.cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--sun);color:var(--sun-ink);font-weight:700;font-size:17px;text-decoration:none;padding:15px 26px;border-radius:14px;border:0;cursor:pointer;font-family:var(--sans);transition:transform .2s,box-shadow .2s;box-shadow:0 8px 24px rgba(0,0,0,.25)}
-.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.32)}
-.btn.wa{background:var(--wa);color:#04210f}
-.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.5)}
-.meta{font-size:14px;color:#c3d49a}
-
-.phone{width:min(280px,100%);margin:0 auto;aspect-ratio:9/18;background:#0b0d08;border-radius:38px;padding:11px;box-shadow:0 30px 70px rgba(0,0,0,.45),0 0 0 2px rgba(255,255,255,.08);transform:rotate(3deg)}
-.phone.flat{transform:rotate(-2deg)}
-.screen{height:100%;border-radius:28px;background:#2f2f2f;color:#fff;overflow:hidden;display:flex;flex-direction:column;font-size:13px}
-.ab{background:#669900;padding:16px 14px;display:flex;justify-content:space-between;align-items:center;font-weight:500;letter-spacing:.2px}
-.tabs{display:flex;gap:8px;padding:10px}
-.tabs span{flex:1;text-align:center;padding:9px 0;border-radius:12px;background:#4a6a10;color:#c9d6a8}
-.tabs span:first-child{background:#669900;color:#fff;font-weight:700}
-.srch{margin:0 14px 4px;padding:8px 2px;border-bottom:1px solid #666;color:#999}
-.hy{padding:11px 14px;border-top:1px solid #444;font-family:Georgia,serif;font-size:13px}
-.hy:first-of-type{border-top:0}
-.rn{display:flex;justify-content:space-between;align-items:center;padding:14px 20px 8px;font-size:18px}
-.rn em{font-style:normal;color:#aaa;font-size:15px}
-.sw{width:30px;height:16px;border-radius:9px;background:#555;position:relative;margin-left:6px}
-.sw::after{content:"";position:absolute;left:2px;top:2px;width:12px;height:12px;border-radius:50%;background:#ddd}
-.rt{margin:0;padding:6px 18px;font:12px/1.5 Georgia,serif;color:#fff}
-.rt.ch{color:#3aa0e0;font-style:italic}
-
-section.s{padding:84px 0}
-section.s.t0{padding-top:0}
-h2{font-family:var(--serif);font-size:clamp(28px,4vw,40px);line-height:1.15;letter-spacing:-.6px;margin-bottom:14px}
-.sub{color:var(--muted);max-width:34em;margin-bottom:44px;font-size:18px}
-.points{display:grid;grid-template-columns:repeat(3,1fr);gap:34px 26px}
-.pt .ic{font-size:26px;margin-bottom:10px}
-.pt h3{font-size:19px;margin-bottom:6px}
-.pt p{color:var(--muted);font-size:16px}
-
-.read{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
-.read .ph{order:-1}
-.checks{display:grid;gap:12px;margin-top:22px;list-style:none}
-.checks li{display:flex;gap:12px;align-items:flex-start}
-.checks li::before{content:"\2713";flex:none;width:24px;height:24px;border-radius:50%;background:var(--brand-2);color:#fff;font-size:13px;font-weight:700;display:grid;place-items:center;margin-top:2px}
-
-.idx input{width:100%;max-width:460px;font:500 17px var(--sans);padding:14px 18px;border-radius:14px;border:1px solid var(--line);background:var(--surface);color:var(--ink);margin-bottom:22px}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 22px}
-.hi{display:flex;align-items:center;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:13px 16px;font-family:Georgia,serif}
-.hi b{flex:none;min-width:34px;height:34px;border-radius:10px;background:var(--brand-2);color:#fff;font:700 14px var(--sans);display:grid;place-items:center;padding:0 6px}
-.more{color:var(--muted);margin-top:18px}
-.empty{display:none;color:var(--muted);margin-top:6px}
-
-.panel{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:44px;display:grid;grid-template-columns:1fr 1fr;gap:44px}
-ol{list-style:none;counter-reset:s;display:grid;gap:18px}
-ol li{counter-increment:s;display:flex;gap:14px;align-items:flex-start}
-ol li::before{content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;background:var(--brand-2);color:#fff;font-weight:700;font-size:14px;display:grid;place-items:center}
-.note{color:var(--muted);font-size:15px;margin-top:16px}
-
-.faq{max-width:760px}
-details{border-bottom:1px solid var(--line);padding:18px 0}
-summary{cursor:pointer;font-weight:700;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-size:24px;line-height:1;color:var(--brand)}
-details[open] summary::after{content:"\2212"}
-details p{color:var(--muted);margin-top:10px;max-width:40em}
-details a{color:var(--brand);font-weight:700}
-
-.story{max-width:760px}
-.story p{font-family:var(--serif);font-size:clamp(20px,2.6vw,26px);line-height:1.45}
-
-.final{text-align:center;background:linear-gradient(160deg,var(--hero-a),var(--hero-b));color:#fff;border-radius:28px;padding:60px 24px}
-.final h2{margin-bottom:10px}
-.final p{color:#dfeac4;margin-bottom:26px}
-.final .cta{justify-content:center}
-.direct{margin-top:26px;font-size:15px;color:#dfeac4}
-.direct a{color:#fff;font-weight:700}
-
-footer{border-top:1px solid var(--line);color:var(--muted);text-align:center;font-size:14px;padding:30px 20px 40px}
-footer strong{color:var(--ink)}
-footer a{color:var(--brand);font-weight:700}
-
-@media(max-width:800px){
-  .hero .wrap{grid-template-columns:1fr;padding-top:52px;padding-bottom:64px;gap:44px}
-  .points{grid-template-columns:1fr}
-  .read{grid-template-columns:1fr;gap:40px}.read .ph{order:0}
-  .grid{grid-template-columns:1fr}
-  .panel{grid-template-columns:1fr;padding:28px 22px;gap:28px}
-  .nav-right a.l{display:none}
-  section.s{padding:60px 0}
-  .btn{width:100%}
+/* Editorial typography refinement — stronger hierarchy, cleaner reading */
+:root{--serif:"Lora",Georgia,serif;--display:"Cormorant Garamond",Georgia,serif}
+body{font-family:var(--sans);font-size:15px;letter-spacing:.005em}
+.brand-name{font-family:var(--display);font-weight:600;font-size:22px;letter-spacing:.055em}
+.brand-sub{font-family:var(--sans);font-weight:600;letter-spacing:.17em}
+.navlinks a,.eyebrow,.topline,.btn,.hero-note,.footer-inner{font-family:var(--sans)}
+.hero h1{font-family:var(--display);font-weight:600;letter-spacing:-.035em;line-height:.91}
+.hero h1 em{font-family:var(--display);font-weight:500;font-style:italic}
+.hero-lead{font-family:var(--sans);font-size:16px;line-height:1.85;letter-spacing:0}
+.art-caption{font-family:var(--display);font-size:23px;font-weight:500}
+.marquee{font-family:var(--display);font-size:20px;font-weight:500}
+.intro-item strong{font-family:var(--display);font-size:19px;font-weight:600;line-height:1.15}
+.section-head h2,.manifesto-copy h2,.reading-copy h2,.closing h2{font-family:var(--display);font-weight:600;letter-spacing:-.025em;line-height:.98}
+.section-head h2 em,.manifesto-copy h2 em,.reading-copy h2 em,.closing h2 em{font-family:var(--display);font-weight:500;font-style:italic}
+.section-desc,.manifesto-copy>p,.reading-copy>p,.closing p{font-family:var(--sans);font-size:15px;line-height:1.9;letter-spacing:0}
+.manifesto-quote{font-family:var(--display);font-size:29px;font-weight:500}
+.feature h3{font-family:var(--display);font-size:29px;font-weight:600;line-height:1.05}
+.feature p{font-family:var(--sans);font-size:13px;line-height:1.85}
+.hymn-title,.hymn-name{font-family:var(--display);font-weight:600}
+.install h2,.faq-wrap h2{font-family:var(--display);font-weight:600}
+.steps li,.faq-wrap p{font-family:var(--sans);line-height:1.85}
+.footer-brand{font-family:var(--display);font-size:22px;font-weight:600}
+@media(max-width:900px){.brand-name{font-size:20px}}
+@media(max-width:650px){
+ .hero h1{font-size:clamp(54px,14vw,78px);line-height:.94}
+ .section-head h2{font-size:clamp(46px,12vw,58px)}
+ .manifesto-copy h2,.reading-copy h2,.install h2,.faq-wrap h2{font-size:clamp(48px,12vw,60px)}
+ .closing h2{font-size:clamp(50px,12vw,64px)}
+ .intro-item strong{font-size:17px}
+ .feature h3{font-size:25px}
 }
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* Readability & accessibility */
+.brand-name,.brand-sub{display:block}
+.hero-index .eyebrow:last-child{white-space:nowrap}
+:root{--gold-text:#7a5c2b;--muted:#5b5348}
+[hidden]{display:none!important}
+.skip{position:absolute;left:-999px;top:8px;z-index:60;background:var(--dark);color:var(--white);padding:12px 18px;font-size:14px;text-decoration:none}
+.skip:focus{left:8px}
+.eyebrow{color:var(--gold-text);font-size:11px}
+.feature-band .eyebrow,.closing .eyebrow{color:var(--gold-light)}
+.brand-mark,.intro-symbol,.hymn b,.faq summary:after,.check-list li:before,.hymn-search span,.steps li:before{color:var(--gold-text)}
+.topline{font-size:11px;min-height:32px;height:auto;padding:6px 16px;text-align:center}
+.brand-sub{font-size:10px}
+.navlinks a{font-size:12px}
+.btn{font-size:12px;min-height:48px}
+.hero-note{font-size:12px}
+.intro-item small{font-size:13px}
+.feature-no{font-size:14px}
+.feature p{font-size:14px}
+.check-list li{font-size:14px}
+.faq details p{font-size:15px}
+.faq details a{color:#6b4e22}
+.hymn b{font-size:12px}
+.lang button{font-size:12px;padding:7px 12px}
+.menu-btn{width:44px;height:44px;color:var(--ink)}
+.hymn-search input::placeholder{color:#6b6357;opacity:1}
+.footer-inner{font-size:12px}.footer-note{font-size:12px;color:#a89c8a}
+.footer-inner a{color:#e2d8c7;text-underline-offset:3px}
+.closing .secondary a{font-size:14px;padding:8px 2px}
+.closing .secondary{gap:12px 26px}
+@media(max-width:650px){.brand-sub{display:none}.nav{gap:10px}.brand{gap:9px;min-width:0}.brand-name{font-size:17px;letter-spacing:.03em;white-space:nowrap}.lang button{padding:7px 9px}.topline{font-size:10px}.feature p{font-size:13px}}
 </style>
 </head>
 <body>
-
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<div class="topline">A collection of faith · A heritage of song · Free for everyone</div>
 <header>
-  <div class="wrap nav">
-    <a href="#top" class="logo"><i aria-hidden="true">♪</i>NYIMBO ZA UMOJA</a>
-    <div class="nav-right">
-      <a class="l" href="#features" data-i18n="navFeatures">Features</a>
-      <a class="l" href="#hymns" data-i18n="navHymns">Hymns</a>
-      <a class="l" href="#faq" data-i18n="navFaq">FAQ</a>
-      <a class="l" href="#contact" data-i18n="navContact">Contact</a>
-      <div class="lang" role="group" aria-label="Language">
-        <button type="button" data-lang="en" aria-pressed="true">EN</button>
-        <button type="button" data-lang="sw" aria-pressed="false">SW</button>
-      </div>
-    </div>
-  </div>
+ <div class="shell nav">
+  <a class="brand" href="#top" aria-label="Nyimbo Za Umoja home"><span class="brand-mark">♪</span><span><span class="brand-name">NYIMBO ZA UMOJA</span><span class="brand-sub">WIMBO WA IMANI · SONGS OF FAITH</span></span></a>
+  <nav class="navlinks" id="navlinks" aria-label="Main navigation">
+   <a href="#story" data-i18n="navStory">Our story</a><a href="#features" data-i18n="navFeatures">The collection</a><a href="#hymns" data-i18n="navHymns">Hymn index</a><a href="#install" data-i18n="navInstall">How to begin</a><a href="#contact" data-i18n="navContact">Contact</a>
+  </nav>
+  <div class="navtools"><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="sw" aria-pressed="false">SW</button></div><button type="button" class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-controls="navlinks" aria-expanded="false">☰</button></div>
+ </div>
 </header>
-
-<section class="hero" id="top">
-  <div class="wrap">
-    <div>
-      <h1 data-i18n="heroTitle">Your Nyimbo Za Umoja hymns, always with you.</h1>
-      <p class="lead" data-i18n="heroSubtitle">100+ Swahili gospel hymns in one simple Android app. Read, search and sing along, even without internet.</p>
-      <div class="cta">
-        <a class="btn" href="https://github.com/roluxstudios/nyimbo-za-umoja/releases/download/v1.0.2/Nyimbo.za.Umoja.apk">
-          <span aria-hidden="true">⬇</span><span data-i18n="downloadApp">Download the app</span>
-        </a>
-        <span class="meta" data-i18n="meta">Free for Android • Works offline</span>
-      </div>
-    </div>
-    <div class="phone" aria-hidden="true">
-      <div class="screen">
-        <div class="ab"><span>☰</span><span>NYIMBO ZA UMOJA</span><span>⋮</span></div>
-        <div class="tabs"><span>All</span><span>Favorites ❤️</span></div>
-        <div class="srch">🔍 Search...</div>
-        <div class="hy">1.UMOJA</div>
-        <div class="hy">2.JINA LA YESU</div>
-        <div class="hy">3.UPENDO</div>
-        <div class="hy">4.BWANA AMENITUMA</div>
-        <div class="hy">5.SIKU ZA MWISHO</div>
-        <div class="hy">6.KATIKA MJI WA TARSO</div>
-        <div class="hy">7.NAMDHANI YESU MWOKOZI</div>
-      </div>
-    </div>
-  </div>
+<main id="main"><span id="top"></span>
+<section class="hero">
+ <div class="hero-copy">
+  <div class="hero-index"><span class="eyebrow" data-i18n="heroEyebrow">The hymn collection · Est. in faith</span><span class="rule"></span><span class="eyebrow">01 / 05</span></div>
+  <h1 data-i18n="heroTitle">A song for every season. <em>A faith for every generation.</em></h1>
+  <p class="hero-lead" data-i18n="heroSubtitle">The enduring words of Swahili gospel hymns, brought together in one thoughtful collection. Keep the songs close, wherever life takes you.</p>
+  <div class="hero-actions"><a class="btn" href="https://github.com/roluxstudios/nyimbo-za-umoja/releases/latest/download/Nyimbo.za.Umoja.apk"><span aria-hidden="true">↓</span><span data-i18n="downloadApp">Download APK</span></a><a class="btn btn-light" href="#story" data-i18n="exploreStory">Explore our story ↗</a></div>
+  <p class="hero-note" data-i18n="meta">FREE FOR ANDROID &nbsp;·&nbsp; READ OFFLINE &nbsp;·&nbsp; MADE FOR SHARED WORSHIP</p>
+ </div>
+ <div class="hero-art">
+  <img src="assets/church-interior.jpg" alt="The old brick Bethany Church of Christ building in West Virginia" data-i18n-alt="heroAlt" fetchpriority="high" decoding="async">
+  <div class="hero-count">A living collection · 100+ hymns</div>
+  <div class="art-caption"><small>THE SOUND OF TOGETHERNESS</small>Where every voice belongs.</div>
+ </div>
 </section>
-
-<section class="s" id="features">
-  <div class="wrap">
-    <h2 data-i18n="whyTitle">Everything you need to sing</h2>
-    <p class="sub" data-i18n="whySubtitle">Simple on purpose: find a hymn, open it, sing.</p>
-    <div class="points">
-      <div class="pt"><div class="ic" aria-hidden="true">📖</div><h3 data-i18n="f1t">100+ hymns</h3><p data-i18n="f1p">The Nyimbo Za Umoja collection in one place, ready whenever you open the app.</p></div>
-      <div class="pt"><div class="ic" aria-hidden="true">📶</div><h3 data-i18n="f2t">Works offline</h3><p data-i18n="f2p">No data or Wi-Fi needed, so it is ready at church, at home or on the road.</p></div>
-      <div class="pt"><div class="ic" aria-hidden="true">🔎</div><h3 data-i18n="f3t">Search and favorites</h3><p data-i18n="f3p">Find a hymn by name or number, and keep the ones you love in Favorites.</p></div>
-      <div class="pt"><div class="ic" aria-hidden="true">🌍</div><h3 data-i18n="f4t">English versions</h3><p data-i18n="f4p">Flip a switch to read a hymn in English. More are being added over time.</p></div>
-      <div class="pt"><div class="ic" aria-hidden="true">🌗</div><h3 data-i18n="f5t">Read your way</h3><p data-i18n="f5p">Choose light, dark or your phone's look, pick your reading font, and keep the screen on while you sing.</p></div>
-      <div class="pt"><div class="ic" aria-hidden="true">🔔</div><h3 data-i18n="f6t">Daily hymn reminder</h3><p data-i18n="f6p">Get one encouraging hymn as a daily notification, at the time you choose.</p></div>
-    </div>
-  </div>
+<div class="marquee"><span>FAITH <b>✦</b> FELLOWSHIP <b>✦</b> WORSHIP <b>✦</b> HERITAGE <b>✦</b> HOPE <b>✦</b></span><span>FAITH <b>✦</b> FELLOWSHIP <b>✦</b> WORSHIP <b>✦</b> HERITAGE <b>✦</b> HOPE <b>✦</b></span></div>
+<div class="shell intro-strip">
+ <div class="intro-item"><span class="intro-symbol">♬</span><div><strong data-i18n="strip1">A treasured collection</strong><small data-i18n="strip1s">100+ Swahili gospel hymns</small></div></div>
+ <div class="intro-item"><span class="intro-symbol">⌘</span><div><strong data-i18n="strip2">Always within reach</strong><small data-i18n="strip2s">Available offline</small></div></div>
+ <div class="intro-item"><span class="intro-symbol">♡</span><div><strong data-i18n="strip3">Make it your own</strong><small data-i18n="strip3s">Save your favourites</small></div></div>
+ <div class="intro-item"><span class="intro-symbol">◎</span><div><strong data-i18n="strip4">For every community</strong><small data-i18n="strip4s">Made for shared worship</small></div></div>
+</div>
+<section class="section" id="story">
+ <div class="shell manifesto">
+  <div class="manifesto-image"><img src="assets/open-hymnbook.jpg" alt="An open hymnbook resting on a wooden church pew in warm window light" data-i18n-alt="storyAlt" loading="lazy" decoding="async"></div>
+  <div class="manifesto-copy"><span class="eyebrow" data-i18n="storyEyebrow">A heritage carried in song</span><h2 data-i18n="storyTitle">More than words. <em>A shared inheritance.</em></h2><p data-i18n="storyText">Some songs stay with us. They accompany generations through quiet prayer, joyful gathering and the ordinary moments in between. NYIMBO ZA UMOJA brings a much-loved collection of Swahili Gospel Hymns together in one accessible place — created to help people find the words, remember the melodies and worship together.</p><div class="manifesto-quote" data-i18n="quote">“One song can bring many hearts together.”</div></div>
+ </div>
 </section>
-
-<section class="s t0">
-  <div class="wrap read">
-    <div>
-      <h2 data-i18n="readTitle">Clear to read, easy to follow</h2>
-      <p class="sub" style="margin-bottom:0" data-i18n="readText">Open any hymn and the words are right there, in large comfortable text.</p>
-      <ul class="checks">
-        <li data-i18n="read1">The chorus stands out in blue, so everyone knows when to join in.</li>
-        <li data-i18n="read2">Move to the next or previous hymn with one tap.</li>
-        <li data-i18n="read3">Tap the heart to save a hymn to your Favorites.</li>
-        <li data-i18n="read4">Flip the switch to read a hymn in English. More English versions are being added.</li>
-      </ul>
-    </div>
-    <div class="ph">
-      <div class="phone flat" aria-hidden="true">
-        <div class="screen">
-          <div class="ab"><span>←</span><span>MWANANGU KARIBU</span><span>⋮</span></div>
-          <div class="rn"><span>←</span><span>16.</span><span>→</span><em>♥</em><u class="sw"></u></div>
-          <p class="rt">1. Nilipopotea katika dhambini,<br>Nilikuwa kama mwana mpotevu<br>Yesu alikuja kuniponya mimi,<br>Akanirudisha kwa Babangu</p>
-          <p class="rt ch">Mwanangu karibu, mwanangu karibu<br>Tukae na Yesu Mwokozi wangu,<br>Aliyeniponya kutoka dhambini<br>Akanirudisha kwa Babangu x2</p>
-          <p class="rt">2. Malaika pale wananingojea,<br>Mji wa Kanaani wako na Yesu<br>Aliyeniponya kutoka dhambi,<br>Akanirudisha kwa Babangu</p>
-          <p class="rt">3. Nikienda mbinguni nitafurahia,<br>Nikae na Yesu Mwokozi wangu<br>Aliyeniponya kutoka dhambini,<br>Akanirudisha kwa Babangu</p>
-        </div>
-      </div>
-    </div>
+<section class="feature-band" id="features">
+ <div class="shell">
+  <div class="section-head"><div><span class="eyebrow" data-i18n="featureEyebrow">Thoughtfully made for worship</span><h2 data-i18n="featureTitle">A simple home for <em>timeless songs.</em></h2></div><p class="section-desc" data-i18n="featureDesc">Everything is designed around the moment that matters: finding a hymn and being able to sing it.</p></div>
+  <div class="feature-grid">
+   <article class="feature"><span class="feature-no">01 / THE COLLECTION</span><h3 data-i18n="f1t">100+ hymns</h3><p data-i18n="f1p">A wide selection of Nyimbo Za Umoja hymns gathered in one place.</p></article>
+   <article class="feature"><span class="feature-no">02 / WITHOUT SIGNAL</span><h3 data-i18n="f2t">Works offline</h3><p data-i18n="f2p">Once installed, your hymns are ready without data or Wi-Fi.</p></article>
+   <article class="feature"><span class="feature-no">03 / FIND YOUR SONG</span><h3 data-i18n="f3t">Search & favourites</h3><p data-i18n="f3p">Find a hymn by title or number and save the ones you return to.</p></article>
+   <article class="feature"><span class="feature-no">04 / TWO LANGUAGES</span><h3 data-i18n="f4t">English versions</h3><p data-i18n="f4p">Switch to English where a translation is available. More are being added.</p></article>
+   <article class="feature"><span class="feature-no">05 / YOUR READING</span><h3 data-i18n="f5t">A comfortable view</h3><p data-i18n="f5p">Choose light or dark mode, select your reading font and keep the screen awake.</p></article>
+   <article class="feature"><span class="feature-no">06 / A DAILY MOMENT</span><h3 data-i18n="f6t">Daily reminder</h3><p data-i18n="f6p">Receive an encouraging hymn notification at a time you choose.</p></article>
   </div>
+ </div>
 </section>
-
-<section class="s t0 idx" id="hymns">
-  <div class="wrap">
-    <h2 data-i18n="idxTitle">Browse the hymns</h2>
-    <p class="sub" style="margin-bottom:24px" data-i18n="idxSub">A taste of what is inside. Type a title or a number.</p>
-    <input id="q" type="search" autocomplete="off" aria-label="Search hymns" placeholder="Search...">
-    <div class="grid" id="list"></div>
-    <p class="empty" id="empty" data-i18n="idxEmpty">No match here, but the app has 100+ hymns to search.</p>
-    <p class="more" data-i18n="idxMore">...and many more inside the app.</p>
+<section class="section">
+ <div class="shell reading">
+  <div class="reading-copy"><span class="eyebrow" data-i18n="readingEyebrow">The reading experience</span><h2 data-i18n="readTitle">Let the words <em>lead the way.</em></h2><p data-i18n="readText">Open a hymn and settle into the words. The reading experience is clear, calm and made to keep the congregation together.</p><ul class="check-list"><li data-i18n="read1">The chorus stands out in blue, making it easy to know when everyone joins in.</li><li data-i18n="read2">Move to the next or previous hymn with a single tap.</li><li data-i18n="read3">Save a hymn to your personal Favourites list.</li><li data-i18n="read4">Switch to an English version wherever one is available.</li></ul></div>
+  <div class="phone-stage"><img class="app-shot" src="assets/app-screenshot.jpg" width="720" height="1640" alt="Screenshot of the NYIMBO ZA UMOJA app" data-i18n-alt="shotAlt" loading="lazy" decoding="async"></div>
+ </div>
+</section>
+<section class="section hymn-section" id="hymns">
+ <div class="shell">
+  <div class="section-head"><div><span class="eyebrow" data-i18n="indexEyebrow">A glimpse inside</span><h2 data-i18n="idxTitle">The hymn <em>index.</em></h2></div><p class="section-desc" data-i18n="idxSub">Explore a small selection from the collection. Search by title or hymn number.</p></div>
+  <label class="hymn-search"><span>⌕</span><input id="q" type="search" autocomplete="off" placeholder="Search the collection..." aria-label="Search hymns"></label>
+  <div class="hymn-grid" id="list"></div><p class="empty" id="empty" data-i18n="idxEmpty">No matching title in this preview. Find more than 100 hymns in the app.</p>
+  <p class="eyebrow" style="margin-top:30px" data-i18n="idxMore">A selection from a collection of more than 100 hymns</p>
+ </div>
+</section>
+<section class="section install" id="install">
+ <div class="shell install-layout">
+  <div class="install-copy"><span class="eyebrow" data-i18n="installEyebrow">Begin in a moment</span><h2 data-i18n="installTitle">Your hymns, a tap away.</h2><p data-i18n="installNote">NYIMBO ZA UMOJA is installed directly on your Android phone. Follow these simple steps to begin.</p><a class="btn" href="https://github.com/roluxstudios/nyimbo-za-umoja/releases/latest/download/Nyimbo.za.Umoja.apk"><span aria-hidden="true">↓</span><span data-i18n="downloadApp">Download APK</span></a></div>
+  <ol class="steps"><li data-i18n="step1">Download the APK and wait for the file to finish.</li><li data-i18n="step2">Open the downloaded file from your notifications or Downloads folder.</li><li data-i18n="step3">If Android asks, allow your browser to install apps, then tap Install.</li><li data-i18n="step4">Open NYIMBO ZA UMOJA and find your first hymn.</li></ol>
+ </div>
+</section>
+<section class="section" id="faq">
+ <div class="shell faq-wrap">
+  <div class="faq-intro"><span class="eyebrow" data-i18n="faqEyebrow">A few helpful details</span><h2 data-i18n="faqTitle">Good to <em>know.</em></h2><p data-i18n="faqDesc">A little guidance for getting started and making the most of the collection.</p></div>
+  <div class="faq">
+   <details><summary><span data-i18n="q1">Is the app free?</span></summary><p data-i18n="a1">Yes. NYIMBO ZA UMOJA is free to download and use.</p></details>
+   <details><summary><span data-i18n="q2">Do I need internet to read the hymns?</span></summary><p data-i18n="a2">No. Once the app is installed, the hymns work offline.</p></details>
+   <details><summary><span data-i18n="q3">Why does my phone ask for permission to install?</span></summary><p data-i18n="a3">The app is shared as a direct download rather than through an app store. Android may ask you to allow installs from your browser. You can turn that permission off again after installing.</p></details>
+   <details><summary><span data-i18n="q4">Can I read hymns in English?</span></summary><p data-i18n="a4">Some hymns have an English version you can switch to using the toggle at the top of the hymn. More are being added over time.</p></details>
+   <details><summary><span data-i18n="q6">Play Protect shows a warning. Is the app safe?</span></summary><p data-i18n="a6">Google Play Protect often warns about apps installed outside Google Play, especially from developers it does not know yet. Only install the file from this page or our GitHub release page. If you choose to continue, tap “More details”, then “Install anyway”.</p></details>
+   <details><summary><span data-i18n="q7">Does the app collect my data?</span></summary><p><span data-i18n="a7">No. The app does not ask for internet access, so it cannot send anything about you anywhere. It only asks to show your daily reminder. </span><a href="privacy.html" data-i18n="privacyLink">Read the privacy policy</a></p></details>
+   <details><summary><span data-i18n="q5">A hymn has a mistake, or I want one added.</span></summary><p><span data-i18n="a5">Tell us the hymn title or number and we will take a look.</span> <a data-wa="waFix" href="https://wa.me/254710641256" target="_blank" rel="noopener" data-i18n="a5l">Message us on WhatsApp</a></p></details>
   </div>
+ </div>
 </section>
-
-<section class="s t0" id="install">
-  <div class="wrap">
-    <div class="panel">
-      <div>
-        <h2 data-i18n="installTitle">Getting started takes a minute</h2>
-        <p class="note" data-i18n="installNote">The app is installed straight from the download, so your phone may ask for a quick permission the first time.</p>
-      </div>
-      <ol>
-        <li data-i18n="step1">Tap Download the app and wait for the file to finish.</li>
-        <li data-i18n="step2">Open the downloaded file from your notifications or Downloads folder.</li>
-        <li data-i18n="step3">If asked, allow installing from your browser, then tap Install.</li>
-        <li data-i18n="step4">Open NYIMBO ZA UMOJA and start singing.</li>
-      </ol>
-    </div>
-  </div>
+<section class="closing" id="contact">
+ <div class="shell"><span class="eyebrow" data-i18n="closingEyebrow">Created for the joy of singing together</span><h2 data-i18n="closingTitle">Keep the songs close. <em>Share the joy.</em></h2><p data-i18n="closingText">Questions, feedback or a hymn to suggest? We would love to hear from you.</p><a class="btn" href="https://github.com/roluxstudios/nyimbo-za-umoja/releases/latest/download/Nyimbo.za.Umoja.apk"><span>↓</span><span data-i18n="downloadFull">Download NYIMBO ZA UMOJA</span></a><div class="secondary"><a data-wa="waHello" href="https://wa.me/254710641256" target="_blank" rel="noopener" data-i18n="waBtn">Chat on WhatsApp</a><a href="mailto:roluxstudios735@gmail.com" id="mail" data-i18n="mailBtn">Send an email</a><a href="https://wa.me/" id="share" target="_blank" rel="noopener" data-i18n="shareBtn">Share this app</a><a href="tel:+254710641256">+254 710 641 256</a></div></div>
 </section>
-
-<section class="s t0" id="faq">
-  <div class="wrap faq">
-    <h2 data-i18n="faqTitle">Questions, answered</h2>
-    <details><summary><span data-i18n="q1">Is the app really free?</span></summary><p data-i18n="a1">Yes. NYIMBO ZA UMOJA is free to download and use.</p></details>
-    <details><summary><span data-i18n="q2">Do I need internet to read the hymns?</span></summary><p data-i18n="a2">No. Once the app is installed, the hymns work offline.</p></details>
-    <details><summary><span data-i18n="q3">Why does my phone ask for permission to install?</span></summary><p data-i18n="a3">The app is shared as a direct download instead of through an app store, so Android asks you to allow installs from your browser once. You can switch that permission off again after installing.</p></details>
-    <details><summary><span data-i18n="q4">Can I read hymns in English?</span></summary><p data-i18n="a4">Some hymns have an English version you can switch to with the toggle at the top of the hymn. More are being added over time.</p></details>
-    <details><summary><span data-i18n="q5">A hymn has a mistake, or I want one added.</span></summary><p><span data-i18n="a5">Tell us the hymn title or number and we will take a look.</span> <a data-wa="waFix" href="https://wa.me/254710641256" target="_blank" rel="noopener" data-i18n="a5l">Message us on WhatsApp</a></p></details>
-  </div>
-</section>
-
-<section class="s t0">
-  <div class="wrap story">
-    <h2 data-i18n="storyTitle">Made with love for the Church</h2>
-    <p data-i18n="storyText">NYIMBO ZA UMOJA is a complete collection of Swahili Gospel Hymns to unite believers in worship, developed by Rolux Studios for the Church in Kenya and beyond.</p>
-  </div>
-</section>
-
-<section class="s t0" id="contact">
-  <div class="wrap">
-    <div class="final">
-      <h2 data-i18n="contactTitle">Talk to us</h2>
-      <p data-i18n="contactText">Questions, feedback or a hymn to suggest? We would love to hear from you.</p>
-      <div class="cta">
-        <a class="btn wa" data-wa="waHello" href="https://wa.me/254710641256" target="_blank" rel="noopener"><span aria-hidden="true">💬</span><span data-i18n="waBtn">Chat on WhatsApp</span></a>
-        <a class="btn ghost" id="mail" href="mailto:roluxstudios735@gmail.com"><span aria-hidden="true">✉</span><span data-i18n="mailBtn">Send an email</span></a>
-        <a class="btn ghost" id="share" href="https://wa.me/" target="_blank" rel="noopener"><span aria-hidden="true">↗</span><span data-i18n="shareBtn">Share this app</span></a>
-      </div>
-      <p class="direct"><span data-i18n="directText">Prefer to call or text?</span> <a href="tel:+254710641256">+254 710 641 256</a> &nbsp;•&nbsp; <a href="mailto:roluxstudios735@gmail.com">roluxstudios735@gmail.com</a></p>
-    </div>
-  </div>
-</section>
-
-<section class="s t0">
-  <div class="wrap">
-    <div class="final">
-      <h2 data-i18n="readyTitle">Ready to sing together?</h2>
-      <p data-i18n="readyText">Get NYIMBO ZA UMOJA for Android today. It is free.</p>
-      <div class="cta">
-        <a class="btn" href="https://github.com/roluxstudios/nyimbo-za-umoja/releases/download/v1.0.2/Nyimbo.za.Umoja.apk"><span aria-hidden="true">⬇</span><span data-i18n="downloadFull">Download NYIMBO ZA UMOJA</span></a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <p>© 2026 <strong>NYIMBO ZA UMOJA</strong> by Rolux Studios. <span data-i18n="rights">All rights reserved.</span></p>
-</footer>
-
+</main>
+<footer><div class="shell footer-inner"><div><div class="footer-brand">NYIMBO ZA UMOJA</div><div class="footer-note">A Rolux Studios creation</div></div><div>© 2026 NYIMBO ZA UMOJA. <span data-i18n="rights">All rights reserved.</span> · <a href="privacy.html" data-i18n="privacyLink2">Privacy policy</a></div><div class="footer-note">FAITH · FELLOWSHIP · WORSHIP</div></div></footer>
 <script>
-const T={
-en:{navFeatures:"Features",navHymns:"Hymns",navFaq:"FAQ",navContact:"Contact",
-heroTitle:"Your Nyimbo Za Umoja hymns, always with you.",heroSubtitle:"100+ Swahili gospel hymns in one simple Android app. Read, search and sing along, even without internet.",downloadApp:"Download the app",meta:"Free for Android \u2022 Works offline",
-whyTitle:"Everything you need to sing",whySubtitle:"Simple on purpose: find a hymn, open it, sing.",
-f1t:"100+ hymns",f1p:"The Nyimbo Za Umoja collection in one place, ready whenever you open the app.",
-f2t:"Works offline",f2p:"No data or Wi-Fi needed, so it is ready at church, at home or on the road.",
-f3t:"Search and favorites",f3p:"Find a hymn by name or number, and keep the ones you love in Favorites.",
-f4t:"English versions",f4p:"Flip a switch to read a hymn in English. More are being added over time.",
-f5t:"Read your way",f5p:"Choose light, dark or your phone's look, pick your reading font, and keep the screen on while you sing.",
-f6t:"Daily hymn reminder",f6p:"Get one encouraging hymn as a daily notification, at the time you choose.",
-readTitle:"Clear to read, easy to follow",readText:"Open any hymn and the words are right there, in large comfortable text.",
-read1:"The chorus stands out in blue, so everyone knows when to join in.",read2:"Move to the next or previous hymn with one tap.",read3:"Tap the heart to save a hymn to your Favorites.",read4:"Flip the switch to read a hymn in English. More English versions are being added.",
-idxTitle:"Browse the hymns",idxSub:"A taste of what is inside. Type a title or a number.",idxEmpty:"No match here, but the app has 100+ hymns to search.",idxMore:"...and many more inside the app.",
-installTitle:"Getting started takes a minute",installNote:"The app is installed straight from the download, so your phone may ask for a quick permission the first time.",
-step1:"Tap Download the app and wait for the file to finish.",step2:"Open the downloaded file from your notifications or Downloads folder.",step3:"If asked, allow installing from your browser, then tap Install.",step4:"Open NYIMBO ZA UMOJA and start singing.",
-faqTitle:"Questions, answered",q1:"Is the app really free?",a1:"Yes. NYIMBO ZA UMOJA is free to download and use.",
-q2:"Do I need internet to read the hymns?",a2:"No. Once the app is installed, the hymns work offline.",
-q3:"Why does my phone ask for permission to install?",a3:"The app is shared as a direct download instead of through an app store, so Android asks you to allow installs from your browser once. You can switch that permission off again after installing.",
-q4:"Can I read hymns in English?",a4:"Some hymns have an English version you can switch to with the toggle at the top of the hymn. More are being added over time.",
-q5:"A hymn has a mistake, or I want one added.",a5:"Tell us the hymn title or number and we will take a look.",a5l:"Message us on WhatsApp",
-storyTitle:"Made with love for the Church",storyText:"NYIMBO ZA UMOJA is a complete collection of Swahili Gospel Hymns to unite believers in worship, developed by Rolux Studios for the Church in Kenya and beyond.",
-contactTitle:"Talk to us",contactText:"Questions, feedback or a hymn to suggest? We would love to hear from you.",waBtn:"Chat on WhatsApp",mailBtn:"Send an email",shareBtn:"Share this app",directText:"Prefer to call or text?",
-readyTitle:"Ready to sing together?",readyText:"Get NYIMBO ZA UMOJA for Android today. It is free.",downloadFull:"Download NYIMBO ZA UMOJA",rights:"All rights reserved.",
-waHello:"Hello Rolux Studios, I am writing about the NYIMBO ZA UMOJA app.",waFix:"Hello Rolux Studios, about the NYIMBO ZA UMOJA app: I would like to report a mistake or request a hymn. Hymn title or number: ",
-mailSubj:"NYIMBO ZA UMOJA app",shareMsg:"Check out NYIMBO ZA UMOJA, a free app with 100+ Swahili gospel hymns that works offline:",searchPh:"Search..."},
-sw:{navFeatures:"Vipengele",navHymns:"Nyimbo",navFaq:"Maswali",navContact:"Wasiliana",
-heroTitle:"Nyimbo zako za Umoja, daima nawe.",heroSubtitle:"Zaidi ya nyimbo 100 za Injili za Kiswahili katika programu moja rahisi ya Android. Soma, tafuta na uimbe, hata bila intaneti.",downloadApp:"Pakua programu",meta:"Bure kwa Android \u2022 Inafanya kazi bila intaneti",
-whyTitle:"Kila unachohitaji ili kuimba",whySubtitle:"Rahisi kwa makusudi: tafuta wimbo, ufungue, uimbe.",
-f1t:"Nyimbo 100+",f1p:"Mkusanyiko wa Nyimbo za Umoja mahali pamoja, tayari kila unapofungua programu.",
-f2t:"Bila intaneti",f2p:"Hauhitaji data wala Wi-Fi, hivyo iko tayari kanisani, nyumbani au safarini.",
-f3t:"Tafuta na Vipendwa",f3p:"Tafuta wimbo kwa jina au namba, na uhifadhi uzipendazo kwenye Vipendwa.",
-f4t:"Matoleo ya Kiingereza",f4p:"Washa swichi kusoma wimbo kwa Kiingereza. Mengine yanaongezwa kadri muda unavyokwenda.",
-f5t:"Soma kwa namna yako",f5p:"Chagua mwanga, giza au mwonekano wa simu yako, chagua herufi za kusomea, na uweke skrini iwake ukiimba.",
-f6t:"Kikumbusho cha wimbo wa kila siku",f6p:"Pata wimbo mmoja wa kutia moyo kila siku kama arifa, kwa muda unaochagua.",
-readTitle:"Rahisi kusoma, rahisi kufuata",readText:"Fungua wimbo wowote na maneno yako hapo, kwa maandishi makubwa na yanayosomeka vizuri.",
-read1:"Kiitikio kinaonekana kwa rangi ya samawati, ili kila mtu ajue wakati wa kujiunga.",read2:"Nenda kwenye wimbo unaofuata au uliotangulia kwa kugusa mara moja.",read3:"Gusa moyo kuhifadhi wimbo kwenye Vipendwa.",read4:"Washa swichi kusoma wimbo kwa Kiingereza. Matoleo zaidi ya Kiingereza yanaongezwa.",
-idxTitle:"Vinjari nyimbo",idxSub:"Mfano mdogo wa kilichomo. Andika jina au namba.",idxEmpty:"Hakuna kinacholingana hapa, lakini programu ina nyimbo zaidi ya 100 za kutafuta.",idxMore:"...na nyingine nyingi ndani ya programu.",
-installTitle:"Kuanza kunachukua dakika moja",installNote:"Programu husakinishwa moja kwa moja kutoka kwenye faili uliyopakua, kwa hiyo simu yako inaweza kuomba ruhusa fupi mara ya kwanza.",
-step1:"Gusa Pakua programu na usubiri faili likamilike kupakuliwa.",step2:"Fungua faili hilo kutoka kwenye arifa zako au folda ya Downloads.",step3:"Ukiulizwa, ruhusu kusakinisha kutoka kwenye kivinjari chako, kisha gusa Sakinisha.",step4:"Fungua NYIMBO ZA UMOJA na uanze kuimba.",
-faqTitle:"Maswali na majibu",q1:"Je, programu ni bure kweli?",a1:"Ndiyo. NYIMBO ZA UMOJA ni bure kupakua na kutumia.",
-q2:"Je, ninahitaji intaneti kusoma nyimbo?",a2:"Hapana. Programu ikishasakinishwa, nyimbo zinafanya kazi bila intaneti.",
-q3:"Kwa nini simu yangu inaomba ruhusa ya kusakinisha?",a3:"Programu inatolewa kama faili la kupakua moja kwa moja badala ya kupitia duka la programu, hivyo Android inakuomba uruhusu usakinishaji kutoka kwenye kivinjari mara moja. Unaweza kuzima ruhusa hiyo baada ya kusakinisha.",
-q4:"Je, naweza kusoma nyimbo kwa Kiingereza?",a4:"Baadhi ya nyimbo zina toleo la Kiingereza unaloweza kuwasha kwa swichi juu ya wimbo. Mengine yanaongezwa kadri muda unavyokwenda.",
-q5:"Wimbo una kosa, au nataka mwingine uongezwe.",a5:"Tuambie jina au namba ya wimbo nasi tutaangalia.",a5l:"Tutumie ujumbe WhatsApp",
-storyTitle:"Imeundwa kwa upendo kwa ajili ya Kanisa",storyText:"NYIMBO ZA UMOJA ni mkusanyiko kamili wa Nyimbo za Injili za Kiswahili za kuwaunganisha waumini katika ibada, uliotengenezwa na Rolux Studios kwa ajili ya Kanisa nchini Kenya na kwingineko.",
-contactTitle:"Zungumza nasi",contactText:"Una swali, maoni au wimbo wa kupendekeza? Tungependa kusikia kutoka kwako.",waBtn:"Zungumza kwenye WhatsApp",mailBtn:"Tuma barua pepe",shareBtn:"Shiriki programu hii",directText:"Unapendelea kupiga simu au kutuma SMS?",
-readyTitle:"Tayari kuimba pamoja?",readyText:"Pata NYIMBO ZA UMOJA kwa Android leo. Ni bure.",downloadFull:"Pakua NYIMBO ZA UMOJA",rights:"Haki zote zimehifadhiwa.",
-waHello:"Habari Rolux Studios, nawasiliana kuhusu programu ya NYIMBO ZA UMOJA.",waFix:"Habari Rolux Studios, kuhusu programu ya NYIMBO ZA UMOJA: ningependa kuripoti kosa au kuomba wimbo. Jina au namba ya wimbo: ",
-mailSubj:"Programu ya NYIMBO ZA UMOJA",shareMsg:"Angalia NYIMBO ZA UMOJA, programu ya bure yenye nyimbo 100+ za Injili za Kiswahili inayofanya kazi bila intaneti:",searchPh:"Tafuta..."}
-};
-
 const HYMNS=[[1,"UMOJA"],[2,"JINA LA YESU"],[3,"UPENDO"],[4,"BWANA AMENITUMA"],[5,"SIKU ZA MWISHO"],[6,"KATIKA MJI WA TARSO"],[7,"NAMDHANI YESU MWOKOZI"],[8,"YESU NDIYE MZABIBU"],[9,"SHANGILIA"],[10,"SAFARI YA KUNGOJA"],[11,"YESU ALIKUFA"],[16,"MWANANGU KARIBU"]];
 const NUM="254710641256";
+const T={
+en:{skip:"Skip to content",q6:"Play Protect shows a warning. Is the app safe?",a6:"Google Play Protect often warns about apps installed outside Google Play, especially from developers it does not know yet. Only install the file from this page or our GitHub release page. If you choose to continue, tap “More details”, then “Install anyway”.",q7:"Does the app collect my data?",a7:"No. The app does not ask for internet access, so it cannot send anything about you anywhere. It only asks to show your daily reminder. ",privacyLink:"Read the privacy policy",privacyLink2:"Privacy policy",heroAlt:"The old brick Bethany Church of Christ building in West Virginia",shotAlt:"Screenshot of the NYIMBO ZA UMOJA app",storyAlt:"An open hymnbook resting on a wooden church pew in warm window light",menuOpen:"Open navigation",menuClose:"Close navigation",navStory:"Our story",navFeatures:"The collection",navHymns:"Hymn index",navInstall:"How to begin",navContact:"Contact",heroEyebrow:"The hymn collection · Est. in faith",heroTitle:'A song for every season. <em>A faith for every generation.</em>',heroSubtitle:"The enduring words of Swahili gospel hymns, brought together in one thoughtful collection. Keep the songs close, wherever life takes you.",downloadApp:"Download APK",exploreStory:"Explore our story ↗",meta:"FREE FOR ANDROID · READ OFFLINE · MADE FOR SHARED WORSHIP",strip1:"A treasured collection",strip1s:"100+ Swahili gospel hymns",strip2:"Always within reach",strip2s:"Available offline",strip3:"Make it your own",strip3s:"Save your favourites",strip4:"For every community",strip4s:"Made for shared worship",storyEyebrow:"A heritage carried in song",storyTitle:'More than words. <em>A shared inheritance.</em>',storyText:"Some songs stay with us. They accompany generations through quiet prayer, joyful gathering and the ordinary moments in between. NYIMBO ZA UMOJA brings a much-loved collection of Swahili Gospel Hymns together in one accessible place — created to help people find the words, remember the melodies and worship together.",quote:"“One song can bring many hearts together.”",featureEyebrow:"Thoughtfully made for worship",featureTitle:'A simple home for <em>timeless songs.</em>',featureDesc:"Everything is designed around the moment that matters: finding a hymn and being able to sing it.",f1t:"100+ hymns",f1p:"A wide selection of Nyimbo Za Umoja hymns gathered in one place.",f2t:"Works offline",f2p:"Once installed, your hymns are ready without data or Wi-Fi.",f3t:"Search & favourites",f3p:"Find a hymn by title or number and save the ones you return to.",f4t:"English versions",f4p:"Switch to English where a translation is available. More are being added.",f5t:"A comfortable view",f5p:"Choose light or dark mode, select your reading font and keep the screen awake.",f6t:"Daily reminder",f6p:"Receive an encouraging hymn notification at a time you choose.",readingEyebrow:"The reading experience",readTitle:'Let the words <em>lead the way.</em>',readText:"Open a hymn and settle into the words. The reading experience is clear, calm and made to keep the congregation together.",read1:"The chorus stands out in blue, making it easy to know when everyone joins in.",read2:"Move to the next or previous hymn with a single tap.",read3:"Save a hymn to your personal Favourites list.",read4:"Switch to an English version wherever one is available.",indexEyebrow:"A glimpse inside",idxTitle:'The hymn <em>index.</em>',idxSub:"Explore a small selection from the collection. Search by title or hymn number.",idxEmpty:"No matching title in this preview. Find more than 100 hymns in the app.",idxMore:"A selection from a collection of more than 100 hymns",installEyebrow:"Begin in a moment",installTitle:"Your hymns, a tap away.",installNote:"NYIMBO ZA UMOJA is installed directly on your Android phone. Follow these simple steps to begin.",step1:"Download the APK and wait for the file to finish.",step2:"Open the downloaded file from your notifications or Downloads folder.",step3:"If Android asks, allow your browser to install apps, then tap Install. If Play Protect shows a warning, see the questions below.",step4:"Open NYIMBO ZA UMOJA and find your first hymn.",faqEyebrow:"A few helpful details",faqTitle:'Good to <em>know.</em>',faqDesc:"A little guidance for getting started and making the most of the collection.",q1:"Is the app free?",a1:"Yes. NYIMBO ZA UMOJA is free to download and use.",q2:"Do I need internet to read the hymns?",a2:"No. Once the app is installed, the hymns work offline. You only need data to download the app itself.",q3:"Why does my phone ask for permission to install?",a3:"The app is shared as a direct download rather than through an app store. Android may ask you to allow installs from your browser. You can turn that permission off again after installing.",q4:"Can I read hymns in English?",a4:"Some hymns have an English version you can switch to using the toggle at the top of the hymn. More are being added over time.",q5:"A hymn has a mistake, or I want one added.",a5:"Tell us the hymn title or number and we will take a look.",a5l:"Message us on WhatsApp",closingEyebrow:"Created for the joy of singing together",closingTitle:'Keep the songs close. <em>Share the joy.</em>',closingText:"Questions, feedback or a hymn to suggest? We would love to hear from you.",downloadFull:"Download NYIMBO ZA UMOJA",waBtn:"Chat on WhatsApp",mailBtn:"Send an email",shareBtn:"Share this app",rights:"All rights reserved.",waHello:"Hello Rolux Studios, I am writing about the NYIMBO ZA UMOJA app.",waFix:"Hello Rolux Studios, about the NYIMBO ZA UMOJA app: I would like to report a mistake or request a hymn. Hymn title or number: ",mailSubj:"NYIMBO ZA UMOJA app",shareMsg:"Discover NYIMBO ZA UMOJA, a free Android app with 100+ Swahili gospel hymns that works offline:",searchPh:"Search the collection..."},
+sw:{skip:"Ruka hadi kwenye maudhui",q6:"Play Protect inaonyesha onyo. Je, programu ni salama?",a6:"Google Play Protect mara nyingi huonya kuhusu programu zilizosakinishwa nje ya Google Play, hasa kutoka kwa wasanidi ambao bado haiwajui. Sakinisha faili kutoka ukurasa huu au ukurasa wetu wa GitHub pekee. Ukichagua kuendelea, gusa “Maelezo zaidi”, kisha “Sakinisha hata hivyo”.",q7:"Je, programu inakusanya taarifa zangu?",a7:"Hapana. Programu haiombi ruhusa ya intaneti, kwa hivyo haiwezi kutuma chochote kukuhusu popote. Inaomba tu kuonyesha kikumbusho chako cha kila siku. ",privacyLink:"Soma sera ya faragha",privacyLink2:"Sera ya faragha",heroAlt:"Jengo la zamani la matofali la Kanisa la Bethany la Kristo, West Virginia",shotAlt:"Picha ya skrini ya programu ya NYIMBO ZA UMOJA",storyAlt:"Kitabu cha nyimbo kilichofunguliwa juu ya kiti cha kanisa kwenye mwanga wa dirisha",menuOpen:"Fungua menyu",menuClose:"Funga menyu",navStory:"Habari zetu",navFeatures:"Mkusanyiko",navHymns:"Orodha ya nyimbo",navInstall:"Jinsi ya kuanza",navContact:"Wasiliana",heroEyebrow:"Mkusanyiko wa nyimbo · Imani isiyopitwa",heroTitle:'Wimbo kwa kila majira. <em>Imani kwa kila kizazi.</em>',heroSubtitle:"Maneno yenye kudumu ya nyimbo za Injili za Kiswahili, yamekusanywa pamoja kwa namna rahisi. Zibebe nyimbo hizi popote uendapo.",downloadApp:"Pakua APK",exploreStory:"Soma historia yetu ↗",meta:"BURE KWA ANDROID · BILA INTANETI · KWA IBADA YA PAMOJA",strip1:"Mkusanyiko wa thamani",strip1s:"Nyimbo 100+ za Injili",strip2:"Daima karibu nawe",strip2s:"Zinapatikana bila intaneti",strip3:"Ifanye yako",strip3s:"Hifadhi nyimbo uzipendazo",strip4:"Kwa kila jumuiya",strip4s:"Kwa ibada ya pamoja",storyEyebrow:"Urithi unaoishi katika nyimbo",storyTitle:'Zaidi ya maneno. <em>Urithi wa pamoja.</em>',storyText:"Baadhi ya nyimbo hubaki nasi. Huandamana na vizazi katika maombi ya kimya, mikusanyiko ya furaha na nyakati za kawaida za maisha. NYIMBO ZA UMOJA inakusanya nyimbo za Injili za Kiswahili katika sehemu moja inayofikika kwa urahisi — ili watu wapate maneno, wakumbuke melodia na kuabudu pamoja.",quote:"“Wimbo mmoja unaweza kuunganisha mioyo mingi.”",featureEyebrow:"Imeundwa kwa umakini kwa ajili ya ibada",featureTitle:'Makazi rahisi ya <em>nyimbo zisizopitwa na wakati.</em>',featureDesc:"Kila kipengele kimejengwa kuzunguka jambo muhimu: kupata wimbo na kuweza kuuimba.",f1t:"Nyimbo 100+",f1p:"Mkusanyiko mpana wa Nyimbo za Umoja mahali pamoja.",f2t:"Bila intaneti",f2p:"Baada ya kusakinisha, nyimbo zako zinapatikana bila data wala Wi-Fi.",f3t:"Tafuta na vipendwa",f3p:"Tafuta wimbo kwa jina au namba na uhifadhi unaoupenda.",f4t:"Matoleo ya Kiingereza",f4p:"Badili kwenda Kiingereza pale tafsiri inapopatikana. Nyingine zinaongezwa.",f5t:"Mwonekano unaokufaa",f5p:"Chagua mwanga au giza, aina ya herufi na uweke skrini iwake.",f6t:"Kikumbusho cha kila siku",f6p:"Pokea arifa ya wimbo wa kutia moyo kwa muda unaochagua.",readingEyebrow:"Namna ya kusoma",readTitle:'Acha maneno <em>yaongoze.</em>',readText:"Fungua wimbo na usome maneno yake kwa utulivu. Mwonekano ni safi na rahisi kufuatilia pamoja.",read1:"Kiitikio hujitokeza kwa rangi ya samawati ili iwe rahisi kujua wakati wa kuimba pamoja.",read2:"Nenda kwenye wimbo unaofuata au uliotangulia kwa mguso mmoja.",read3:"Hifadhi wimbo kwenye orodha yako ya Vipendwa.",read4:"Badili kwenda toleo la Kiingereza pale linapopatikana.",indexEyebrow:"Angalia kilichomo",idxTitle:'Orodha ya <em>nyimbo.</em>',idxSub:"Chunguza baadhi ya nyimbo katika mkusanyiko. Tafuta kwa jina au namba.",idxEmpty:"Hakuna jina linalolingana katika mfano huu. Programu ina nyimbo zaidi ya 100.",idxMore:"Sehemu ndogo ya mkusanyiko wenye nyimbo zaidi ya 100",installEyebrow:"Anza baada ya muda mfupi",installTitle:"Nyimbo zako, kwa mguso mmoja.",installNote:"NYIMBO ZA UMOJA husakinishwa moja kwa moja kwenye simu yako ya Android. Fuata hatua hizi rahisi.",step1:"Pakua APK na usubiri faili likamilike.",step2:"Fungua faili kutoka kwenye arifa au folda ya Downloads.",step3:"Android ikiomba, ruhusu kivinjari kusakinisha programu kisha gusa Sakinisha. Play Protect ikionyesha onyo, tazama maswali hapa chini.",step4:"Fungua NYIMBO ZA UMOJA na uchague wimbo wako wa kwanza.",faqEyebrow:"Maelezo machache ya kusaidia",faqTitle:'Ni vizuri <em>kujua.</em>',faqDesc:"Mwongozo mfupi wa kuanza na kutumia vizuri mkusanyiko huu.",q1:"Je, programu ni bure?",a1:"Ndiyo. NYIMBO ZA UMOJA ni bure kupakua na kutumia.",q2:"Je, ninahitaji intaneti kusoma nyimbo?",a2:"Hapana. Programu ikishasakinishwa, nyimbo hufanya kazi bila intaneti. Data inahitajika tu kupakua programu yenyewe.",q3:"Kwa nini simu yangu inaomba ruhusa ya kusakinisha?",a3:"Programu inatolewa kama faili la kupakua moja kwa moja badala ya kupitia duka la programu. Android inaweza kukuomba uruhusu usakinishaji kutoka kwenye kivinjari. Unaweza kuzima ruhusa hiyo baada ya kusakinisha.",q4:"Je, naweza kusoma nyimbo kwa Kiingereza?",a4:"Baadhi ya nyimbo zina toleo la Kiingereza unaloweza kuwasha kwa swichi juu ya wimbo. Nyingine zinaongezwa kadri muda unavyokwenda.",q5:"Wimbo una kosa, au nataka mwingine uongezwe.",a5:"Tuambie jina au namba ya wimbo nasi tutaangalia.",a5l:"Tutumie ujumbe WhatsApp",closingEyebrow:"Imeundwa kwa furaha ya kuimba pamoja",closingTitle:'Zibebe nyimbo moyoni. <em>Shiriki furaha.</em>',closingText:"Una swali, maoni au wimbo wa kupendekeza? Tungependa kusikia kutoka kwako.",downloadFull:"Pakua NYIMBO ZA UMOJA",waBtn:"Zungumza WhatsApp",mailBtn:"Tuma barua pepe",shareBtn:"Shiriki programu",rights:"Haki zote zimehifadhiwa.",waHello:"Habari Rolux Studios, nawasiliana kuhusu programu ya NYIMBO ZA UMOJA.",waFix:"Habari Rolux Studios, kuhusu programu ya NYIMBO ZA UMOJA: ningependa kuripoti kosa au kuomba wimbo. Jina au namba ya wimbo: ",mailSubj:"Programu ya NYIMBO ZA UMOJA",shareMsg:"Gundua NYIMBO ZA UMOJA, programu ya bure ya Android yenye nyimbo 100+ za Injili za Kiswahili inayofanya kazi bila intaneti:",searchPh:"Tafuta katika mkusanyiko..."}
+};
 const list=document.getElementById("list"),q=document.getElementById("q"),empty=document.getElementById("empty");
-list.innerHTML=HYMNS.map(h=>'<div class="hi" data-k="'+(h[0]+" "+h[1]).toLowerCase()+'"><b>'+h[0]+'</b><span>'+h[1]+'</span></div>').join("");
-q.addEventListener("input",()=>{
-  const v=q.value.trim().toLowerCase();let n=0;
-  list.querySelectorAll(".hi").forEach(e=>{const m=!v||e.dataset.k.includes(v);e.style.display=m?"":"none";if(m)n++});
-  empty.style.display=n?"none":"block";
-});
-
-const btns=document.querySelectorAll(".lang button");
-let cur="en";
-function wa(text){return "https://wa.me/"+NUM+"?text="+encodeURIComponent(text)}
-function setLang(l){
-  const s=T[l]?l:"en";cur=s;
-  document.documentElement.lang=s;
-  document.querySelectorAll("[data-i18n]").forEach(el=>{const v=T[s][el.dataset.i18n];if(v)el.textContent=v});
-  document.querySelectorAll("[data-wa]").forEach(a=>{a.href=wa(T[s][a.dataset.wa])});
-  document.getElementById("mail").href="mailto:roluxstudios735@gmail.com?subject="+encodeURIComponent(T[s].mailSubj);
-  document.getElementById("share").href="https://wa.me/?text="+encodeURIComponent(T[s].shareMsg+" "+location.href.split("#")[0]);
-  q.placeholder=T[s].searchPh;
-  btns.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===s)));
-  try{localStorage.setItem("nyimboLanguage",s)}catch(e){}
-}
-let saved="en";
-try{saved=localStorage.getItem("nyimboLanguage")||"en"}catch(e){}
-setLang(saved);
-btns.forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
+function renderHymns(){list.innerHTML=HYMNS.map(h=>`<div class="hymn" data-n="${h[0]}" data-t="${h[1].toLowerCase()}"><b>${String(h[0]).padStart(2,"0")}</b><span>${h[1]}</span></div>`).join("");}
+renderHymns();
+q.addEventListener("input",()=>{const v=q.value.trim().toLowerCase();let n=0;list.querySelectorAll(".hymn").forEach(el=>{const show=!v||(/^\d+$/.test(v)?String(+v)===el.dataset.n:el.dataset.t.includes(v));el.hidden=!show;if(show)n++;});empty.style.display=n?"none":"block";});
+function wa(message){return "https://wa.me/"+NUM+"?text="+encodeURIComponent(message);}
+let current="en";
+function setLang(lang){const s=T[lang]?lang:"en";current=s;document.documentElement.lang=s;document.querySelectorAll("[data-i18n-alt]").forEach(el=>{el.alt=T[s][el.dataset.i18nAlt]||el.alt});document.querySelectorAll("[data-i18n]").forEach(el=>{const value=T[s][el.dataset.i18n];if(value){if(value.includes("<em>"))el.innerHTML=value;else el.textContent=value;}});document.querySelectorAll("[data-wa]").forEach(a=>a.href=wa(T[s][a.dataset.wa]));document.getElementById("mail").href="mailto:roluxstudios735@gmail.com?subject="+encodeURIComponent(T[s].mailSubj);document.getElementById("share").href="https://wa.me/?text="+encodeURIComponent(T[s].shareMsg+" "+location.origin+location.pathname+(s==="sw"?"?lang=sw":""));q.placeholder=T[s].searchPh;document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===s)));try{localStorage.setItem("nyimboLanguage",s)}catch(e){}}
+let saved="en";try{const p=new URLSearchParams(location.search).get("lang"),st=localStorage.getItem("nyimboLanguage"),sw=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""]).some(l=>/^sw/i.test(l));saved=(p&&T[p])?p:(st||(sw?"sw":"en"))}catch(e){}setLang(saved);
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
+const menuBtn=document.getElementById("menuBtn"),nav=document.getElementById("navlinks");
+menuBtn.addEventListener("click",()=>{const open=nav.classList.toggle("open");menuBtn.setAttribute("aria-expanded",String(open));menuBtn.textContent=open?"×":"☰";menuBtn.setAttribute("aria-label",T[current][open?"menuClose":"menuOpen"]);});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&nav.classList.contains("open")){menuBtn.click();menuBtn.focus();}});
+document.getElementById("share").addEventListener("click",e=>{if(navigator.share){e.preventDefault();navigator.share({title:document.title,text:T[current].shareMsg,url:location.origin+location.pathname+(current==="sw"?"?lang=sw":"")}).catch(()=>{});}});
+nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menuBtn.setAttribute("aria-expanded","false");menuBtn.textContent="☰";}));
 </script>
 </body>
 </html>
