@@ -2,7 +2,7 @@
 
 **A free Android app with a timeless collection of Swahili gospel hymns. Read, search and sing offline.**
 
-*Wimbo wa imani · Songs of faith*
+*Nyimbo za imani · Songs of faith*
 
 <p align="center">
   <img src="assets/app-screenshot.jpg" width="260" alt="Screenshot of the NYIMBO ZA UMOJA app">
